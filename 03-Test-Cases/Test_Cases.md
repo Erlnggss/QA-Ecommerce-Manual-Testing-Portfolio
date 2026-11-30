@@ -235,7 +235,7 @@ PASS
 
 # 2. Inventory Test Cases
 
-## TC-INV-001 – Verify Inventory Page After Login
+## TC-INV-001 – Verifikasi halaman inventory setelah login
 
 | Field | Description |
 |---|---|
@@ -246,31 +246,31 @@ PASS
 | Priority | High |
 
 ### Preconditions
-- User has valid credentials.
+- User memiliki kredensial akun valid
 
 ### Test Data
 - Username: standard_user
 - Password: secret_sauce
 
 ### Test Steps
-1. Open the login page.
-2. Login using valid credentials.
-3. Observe the inventory page.
+1. Buka halaman login.
+2. Login dengan kredensial akun valid.
+3. Perhatikan halaman inventory.
 
 ### Expected Result
-- User is redirected to the inventory page.
-- Inventory page is displayed successfully.
-- Product list is visible.
-
+- User diarahkan ke halaman inventory
+- Halaman inventory berhasil ditampikan
+- Daftar produk terlihat
+  
 ### Actual Result
-Not executed.
+User diarahkan ke halaman inventory, halaman inventory berhasil ditampikan dan daftar produk terlihat
 
 ### Status
-NOT RUN
+PASS
 
 ---
 
-## TC-INV-002 – Verify All Available Products Are Displayed
+## TC-INV-002 – Memastikan semua produk yang tersedia ditampilkan
 
 | Field | Description |
 |---|---|
@@ -281,32 +281,32 @@ NOT RUN
 | Priority | High |
 
 ### Preconditions
-- User is logged in.
-- Inventory page is displayed.
+- User sudah login.
+- halaman inventory ditampilkan.
 
 ### Test Data
-- Valid user account.
+- akun valid user.
 
 ### Test Steps
-1. Login to the application.
-2. Open the inventory page.
-3. Observe the available products.
-4. Verify the product list against the application data.
+1. Login web aplikasi.
+2. Buka halaman inventory.
+3. Perhatikan produk-produk yang tersedia.
+4.Verifikasi data produk dengan data aplikasi.
 
 ### Expected Result
-- All expected products are displayed.
-- No product is missing from the inventory list.
-- No unexpected duplicate product is displayed.
+- semua produk ditampilkan.
+- Tidak ada produk yang hilang dari inventory.
+- Tidak ada produk duplikat yang ditampilkan.
 
 ### Actual Result
-Not executed.
+semua produk berhasil ditampilkan dan tidak ada produk duplikan yang ditampilkan.
 
 ### Status
-NOT RUN
+PASS
 
 ---
 
-## TC-INV-003 – Verify Product Names and Prices
+## TC-INV-003 – Verifikasi Nama dan Harga Produk
 
 | Field | Description |
 |---|---|
@@ -317,23 +317,23 @@ NOT RUN
 | Priority | High |
 
 ### Preconditions
-- User is logged in.
-- Inventory page is displayed.
+- User berhasil login.
+- Halaman inventory berhasil ditampikan.
 
 ### Test Data
-- All products available in the inventory.
+- Semua produk tersedia di inventory.
 
 ### Test Steps
-1. Login to the application.
-2. Open the inventory page.
-3. Check each product name.
-4. Check each product price.
-5. Compare the displayed information with the expected product data.
+1. Login aplikasi.
+2. Buka halaman inventory.
+3. Periksa setiap nama produk.
+4. periksa setiap harga produk.
+5. Bandingkan informasi yang ditampilkan dengan data produk yang diharapkan.
 
 ### Expected Result
-- Product names are correct.
-- Product prices are correct.
-- Each price is associated with the correct product.
+- Nama-nama produk sudah benar.
+- Harga produk sudah benar.
+- Setiap harga yang dikaitkan di produk sudah sesuai.
 
 ### Actual Result
 Not executed.
@@ -343,7 +343,7 @@ NOT RUN
 
 ---
 
-## TC-INV-004 – Verify Product Images
+## TC-INV-004 – Verifikasi gambar produk
 
 | Field | Description |
 |---|---|
@@ -354,32 +354,32 @@ NOT RUN
 | Priority | Medium |
 
 ### Preconditions
-- User is logged in.
-- Inventory page is displayed.
+- User berhasil login.
+- Halaman inventory berhasil ditampikan.
 
 ### Test Data
-- All products available in the inventory.
+- Semua produk tersedia di inventory.
 
 ### Test Steps
-1. Login to the application.
-2. Open the inventory page.
-3. Observe all product images.
-4. Verify that each image matches its corresponding product.
+1. Login aplikasi.
+2. Buka halaman inventory.
+3. Periksa setiap gambar produk.
+4. VPastikan setiap gambar sesuai dengan produk yang ditampilkan.
 
 ### Expected Result
-- Product images are displayed successfully.
-- Images are not broken or missing.
-- Each image represents the correct product.
+- Gambar produk berhasil ditampilkan.
+- Gambar tidak rusak atau hilang.
+- Setiap gambar mewakili produk yang tepat.
 
 ### Actual Result
-Not executed.
+Gambar produk berhasil ditampikan, setiap gambar mewakili produk yang tepat dan tidak ada gambar yang hilang/size nya bermasalah.
 
 ### Status
-NOT RUN
+PASS
 
 ---
 
-## TC-INV-005 – Verify Product Detail Page
+## TC-INV-005 – Verifikasi Halaman Detail Produk
 
 | Field | Description |
 |---|---|
@@ -390,24 +390,24 @@ NOT RUN
 | Priority | Medium |
 
 ### Preconditions
-- User is logged in.
-- Inventory page is displayed.
+- User berhasil login.
+- Halaman inventory berhasil ditampilkan.
 
 ### Test Data
 - Sauce Labs Backpack.
 
 ### Test Steps
-1. Login to the application.
-2. Open the inventory page.
-3. Select Sauce Labs Backpack.
-4. Observe the product detail page.
-5. Verify the product name, price, image, and description.
+1. Login aplikasi.
+2. Buka halaman inventory.
+3. Pilih Sauce Labs Backpack.
+4. Perhatikan halaman detail produk.
+5. Verifikasi nama produk, harga, gambar, dan deskripsi.
 
 ### Expected Result
-- The selected product detail page is displayed.
-- Product name matches the selected item.
-- Product price matches the inventory price.
-- Product image and description are displayed correctly.
+- Halaman detail produk yang dipilih ditampilkan.
+- Nama produk sesuai dengan item yang dipilih.
+- Harga produk sesuai dengan harga Inventory.
+- Gambar dan deskripsi produk ditampilkan dengan benar.
 
 ### Actual Result
 Not executed.
