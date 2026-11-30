@@ -226,7 +226,7 @@ PASS
 - Pesan kesalahan yang sesuai ditampilkan.
 
 ### Actual Result
-Login ditolak setelah akun yang dimasukkan terkunci. User tetap berada di halaman login, dan pesan Error ditampilkan..
+Login ditolak setelah akun yang dimasukkan terkunci. User tetap berada di halaman login, dan pesan Error ditampilkan.
 
 ### Status
 PASS
@@ -419,7 +419,7 @@ NOT RUN
 
 # 3. Sorting Test Cases
 
-## TC-SORT-001 – Sort Products by Name A to Z
+## TC-SORT-001 – Urutkan Produk berdasarkan Nama A sampai Z
 
 | Field | Description |
 |---|---|
@@ -430,32 +430,32 @@ NOT RUN
 | Priority | Medium |
 
 ### Preconditions
-- User is logged in.
-- Inventory page is displayed.
+- User berhasil login.
+- Halaman inventory berhasil ditampilkan.
 
 ### Test Data
 - Sort option: Name (A to Z)
 
 ### Test Steps
-1. Login to the application.
-2. Open the inventory page.
-3. Click the sorting dropdown.
-4. Select Name (A to Z).
-5. Observe the product order.
+1. Login aplikasi.
+2. Buka halaman inventory.
+3. Klik menu pilihan pengurutan.
+4. Pilih Nama (A sampai Z).
+5. Perhatikan Produk yang ditampilkan.
 
 ### Expected Result
-- Products are sorted alphabetically from A to Z.
-- The product order is correct.
+- Produk diurutkan secara alfabetis dari A sampai Z.
+- Urutan nama produk sesuai dengan pengurutan dari atas.
 
 ### Actual Result
-Not executed.
+Produk berhasil ditampilkan urutan secara alfabetis A-Z dan produk yang ditampilkan sudah benar.
 
 ### Status
-NOT RUN
+PASS
 
 ---
 
-## TC-SORT-002 – Sort Products by Name Z to A
+## TC-SORT-002 – Urutkan Produk berdasarkan Nama Z sampai A
 
 | Field | Description |
 |---|---|
@@ -466,28 +466,28 @@ NOT RUN
 | Priority | Medium |
 
 ### Preconditions
-- User is logged in.
-- Inventory page is displayed.
+- User berhasil login.
+- Halaman Inventory sudah ditampilkan.
 
 ### Test Data
 - Sort option: Name (Z to A)
 
 ### Test Steps
-1. Login to the application.
-2. Open the inventory page.
-3. Click the sorting dropdown.
-4. Select Name (Z to A).
-5. Observe the product order.
+1. Login aplikasi.
+2. Buka halaman inventory.
+3. Klik menu pilihan pengurutan.
+4. Pilih opsi Name (Z to A).
+5. Perhatikan produk yang ditampikan.
 
 ### Expected Result
-- Products are sorted alphabetically from Z to A.
-- The product order is correct.
+- Produk ditampilkan berdasarkan urutan alfabet dari Z ke A
+- Urutan nama produk sesuai dengan pengurutan menurun.
 
 ### Actual Result
-Not executed.
+Produk berhasil ditampilkan urutan secara alfabetis Z-A dan produk yang ditampilkan sudah benar.
 
 ### Status
-NOT RUN
+PASS
 
 ---
 
