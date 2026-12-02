@@ -1,40 +1,55 @@
 # TEST SCENARIOS
-## E-Commerce Web Application
+## Pengujian Aplikasi E-Commerce SauceDemo
 
-Application: SauceDemo
-Testing Method: Black Box Testing
-Testing Type: Manual Testing
+### Informasi Pengujian
 
-| Scenario ID | Requirement ID | Module | Test Scenario | Type | Priority |
+- Aplikasi: SauceDemo (Swag Labs)
+- Metode Pengujian: Black Box Testing
+- Jenis Pengujian: Manual Testing
+- Tingkat Pengujian: System Testing
+
+## 1. Daftar Test Scenario
+
+| ID Skenario | ID Kebutuhan | Modul | Skenario Pengujian | Jenis | Prioritas |
 |---|---|---|---|---|---|
-| TS-LOGIN-001 | RQ-001 | Login | Memastikan user berhasil login dengan credential valid | Positive | High |
-| TS-LOGIN-002 | RQ-001 | Login | Memastikan login ditolak jika password salah dengan username valid | Negative | High |
-| TS-LOGIN-003 | RQ-001 | Login |Memastikan login ditolak jika username salah dengan password valid | Negative | High |
-| TS-LOGIN-004 | RQ-001 | Login |Memastikan login ditolak apabila tanpa input username valid | Negative | High|
-| TS-LOGIN-005 | RQ-001 | Login | Memastikan login ditolak apabila tanpa input password valid | Negative | High |
-| TS-LOGIN-006 | RQ-001 | Login | Memastikan login ditolak ketika user menggunakan akun yang terkunci dengan credential yang sesuai | Negative | High |
-| TS-INV-001 | RQ-002 | Inventory | Memastikan halaman inventory berhasil ditampilkan setelah user login | Positive | High |
-| TS-INV-002 | RQ-002 | Inventory | Memastikan seluruh produk ditampilkan sesuai daftar produk yang tersedia | Positive | High |
-| TS-INV-003 | RQ-002 | Inventory | Memastikan setiap produk menampilkan nama dan harga yang sesuai | Positive | High |
-| TS-INV-004 | RQ-002 | Inventory | Memastikan gambar setiap produk ditampilkan dengan benar dan sesuai dengan produk terkait | Positive | Medium |
-| TS-INV-005 | RQ-002 | Inventory | Memastikan halaman detail menampilkan informasi sesuai produk yang dipilih dari inventory | Positive | Medium |
-| TS-SORT-001 | RQ-003 | Sorting | Memastikan produk diurutkan berdasarkan nama secara ascending (A–Z) ketika user memilih opsi Name (A to Z) | Positive | Medium | 
-| TS-SORT-002 | RQ-003 | Sorting | Memastikan produk diurutkan berdasarkan nama secara descending (Z–A) ketika user memilih opsi Name (Z to A) | Positive | Medium |
-| TS-SORT-003 | RQ-003 | Sorting | Memastikan produk diurutkan berdasarkan harga dari terendah ke tertinggi ketika user memilih Price (low to high) | Positive | High |
-| TS-SORT-004 | RQ-003 | Sorting | Memastikan produk diurutkan berdasarkan harga dari tertinggi ke terendah ketika user memilih Price (high to low) | Positive | High |
+| TS-LOGIN-001 | RQ-001 | Login | Memastikan pengguna berhasil login menggunakan kredensial valid | Positive | High |
+| TS-LOGIN-002 | RQ-001 | Login | Memastikan login ditolak ketika password salah dan username valid | Negative | High |
+| TS-LOGIN-003 | RQ-001 | Login | Memastikan login ditolak ketika username tidak valid dan password valid | Negative | High |
+| TS-LOGIN-004 | RQ-001 | Login | Memastikan login ditolak ketika kolom username dikosongkan | Negative | High |
+| TS-LOGIN-005 | RQ-001 | Login | Memastikan login ditolak ketika kolom password dikosongkan | Negative | High |
+| TS-LOGIN-006 | RQ-001 | Login | Memastikan login ditolak ketika menggunakan akun terkunci | Negative | High |
+| TS-INV-001 | RQ-002 | Inventory | Memastikan halaman Inventory ditampilkan setelah pengguna berhasil login | Positive | High |
+| TS-INV-002 | RQ-002 | Inventory | Memastikan seluruh produk tersedia dan ditampilkan tanpa duplikat | Positive | High |
+| TS-INV-003 | RQ-002 | Inventory | Memastikan nama dan harga setiap produk ditampilkan dengan benar | Positive | High |
+| TS-INV-004 | RQ-002 | Inventory | Memastikan gambar setiap produk ditampilkan dengan benar | Positive | Medium |
+| TS-INV-005 | RQ-002 | Inventory | Memastikan halaman detail menampilkan informasi produk yang dipilih | Positive | Medium |
+| TS-SORT-001 | RQ-003 | Sorting | Memastikan produk diurutkan berdasarkan nama A sampai Z | Positive | Medium |
+| TS-SORT-002 | RQ-003 | Sorting | Memastikan produk diurutkan berdasarkan nama Z sampai A | Positive | Medium |
+| TS-SORT-003 | RQ-003 | Sorting | Memastikan produk diurutkan berdasarkan harga terendah ke tertinggi | Positive | High |
+| TS-SORT-004 | RQ-003 | Sorting | Memastikan produk diurutkan berdasarkan harga tertinggi ke terendah | Positive | High |
 
-## Requirement Traceability Matrix (RTM)
+## 2. Requirement Traceability Matrix (RTM)
 
-| Requirement ID | Requirement | Test Scenario IDs | Coverage Status |
+| ID Kebutuhan | Kebutuhan | ID Skenario | Status Cakupan |
 |---|---|---|---|
-| RQ-001 | Login | TS-LOGIN-001, TS-LOGIN-002, TS-LOGIN-003, TS-LOGIN-004, TS-LOGIN-005, TS-LOGIN-006 | Covered |
-| RQ-002 | Inventory | TS-INV-001, TS-INV-002, TS-INV-003, TS-INV-004, TS-INV-005 | Covered |
-| RQ-003 | Sorting | TS-SORT-001, TS-SORT-002, TS-SORT-003, TS-SORT-004 | Covered |
+| RQ-001 | Fitur Login | TS-LOGIN-001 sampai TS-LOGIN-006 | Covered |
+| RQ-002 | Fitur Inventory | TS-INV-001 sampai TS-INV-005 | Covered |
+| RQ-003 | Fitur Sorting | TS-SORT-001 sampai TS-SORT-004 | Covered |
 
-## Scenario Summary
+## 3. Ringkasan Test Scenario
 
-- Total Test Scenarios: 16
-- Positive Scenarios: 11
-- Negative Scenarios: 5
+| Keterangan | Jumlah |
+|---|---:|
+| Total Test Scenario | 15 |
+| Positive Scenario | 10 |
+| Negative Scenario | 5 |
+| Total Requirement | 3 |
+| Requirement Terpenuhi Cakupannya | 3 |
 
-Status: Complete
+## 4. Kesimpulan
+
+Sebanyak 15 Test Scenario telah disusun untuk menguji tiga modul utama aplikasi SauceDemo, yaitu Login, Inventory, dan Sorting.
+
+Seluruh kebutuhan pengujian telah memiliki skenario yang sesuai dan tercatat dalam Requirement Traceability Matrix.
+
+Status penyusunan Test Scenario: **Complete**.
