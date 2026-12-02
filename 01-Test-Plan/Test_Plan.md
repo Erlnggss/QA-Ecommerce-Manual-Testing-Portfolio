@@ -1,94 +1,123 @@
 # TEST PLAN
-## E-Commerce Web Application Testing
+## Pengujian Aplikasi E-Commerce SauceDemo
 
-### 1. Project Overview
-- Project Name: E-Commerce Web Application Testing
-- Application Under Test: SauceDemo
-- Application Type: Web Application
-- Testing Type: Manual Testing
-- Testing Methodology: Black Box Testing
-- QA Role: Junior QA Engineer
+### 1. Informasi Proyek
 
-### 2. Testing Objective
-Tujuan dari pengujian ini adalah untuk memverifikasi bahwa fungsi-fungsi utama aplikasi e-commerce berjalan sesuai dengan persyaratan yang telah ditetapkan.
-Pengujian akan berfokus pada identifikasi defect, validasi alur kerja user, serta memastikan bahwa aplikasi menyediakan fungsionalitas yang diharapkan.
+| Keterangan | Detail |
+|---|---|
+| Nama Proyek | Pengujian Aplikasi E-Commerce |
+| Aplikasi yang Diuji | SauceDemo (Swag Labs) |
+| Jenis Aplikasi | Aplikasi Web |
+| Jenis Pengujian | Manual Testing |
+| Metode Pengujian | Black Box Testing |
+| Tingkat Pengujian | System Testing |
+| Peran | Junior QA Engineer |
 
-### 3. Scope of Testing
+### 2. Tujuan Pengujian
+
+Tujuan pengujian ini adalah memastikan fitur utama aplikasi SauceDemo berjalan sesuai dengan hasil yang diharapkan.
+
+Pengujian berfokus pada validasi fungsi Login, Inventory, dan Sorting untuk mengidentifikasi ketidaksesuaian antara hasil aktual dan hasil yang diharapkan.
+
+### 3. Cakupan Pengujian
 
 #### In Scope
-- Login functionality
-- Product inventory
-- Product sorting
-- Product details
-- Shopping cart
-- Checkout form
-- Order completion
+
+- Login menggunakan kredensial valid.
+- Login menggunakan kredensial tidak valid.
+- Validasi Login dengan kolom kosong.
+- Login menggunakan akun terkunci.
+- Tampilan halaman Inventory.
+- Kelengkapan daftar produk.
+- Kesesuaian nama dan harga produk.
+- Tampilan gambar produk.
+- Halaman detail produk.
+- Pengurutan produk berdasarkan nama.
+- Pengurutan produk berdasarkan harga.
 
 #### Out of Scope
-- Backend API testing
-- Database testing
-- Load testing
-- Security penetration testing
-- Payment gateway integration testing
 
-### 4. Testing Approach
-Pengujian akan dilakukan secara manual dengan menggunakan metodologi pengujian Black Box Testing.
+- Shopping Cart.
+- Checkout.
+- Order Completion.
+- Backend API Testing.
+- Database Testing.
+- Load Testing.
+- Security Penetration Testing.
+- Payment Gateway Integration Testing.
 
-Pendekatan pengujian mencakup:
-- Functional testing
-- Positive testing
-- Negative testing
-- Exploratory testing
-- Regression testing
+### 4. Pendekatan Pengujian
 
-Skenario pengujian dan kasus pengujian akan dirancang berdasarkan persyaratan yang telah ditetapkan. Hasil aktual akan dibandingkan dengan hasil yang diharapkan untuk mengidentifikasi defect.
+Pengujian dilakukan secara manual menggunakan metode Black Box Testing.
 
-### 5. Test Environment
-- Application: SauceDemo
-- Application URL: https://www.saucedemo.com/
-- Testing Platform: Web Browser
-- Browser: Google Chrome
-- Operating System: Windows.
-- Testing Type: Manual Testing
+Pendekatan pengujian meliputi:
 
-### 6. Entry Criteria
-Pengujian dapat dimulai ketika:
-- Aplikasi tersebut dapat diakses.
+- Functional Testing untuk memverifikasi fungsi aplikasi.
+- Positive Testing untuk menguji masukan yang valid.
+- Negative Testing untuk menguji masukan yang tidak valid.
+- Pemeriksaan hasil aktual dengan hasil yang diharapkan.
+
+Test Scenario dan Test Case disusun berdasarkan tiga modul utama, yaitu Login, Inventory, dan Sorting.
+
+### 5. Lingkungan Pengujian
+
+| Keterangan | Detail |
+|---|---|
+| Aplikasi | SauceDemo |
+| URL | https://www.saucedemo.com/ |
+| Platform | Web Browser |
+| Browser | Microsoft Edge |
+| Sistem Operasi | Windows |
+| Jenis Pengujian | Manual Testing |
+
+### 6. Kriteria Memulai Pengujian
+
+Pengujian dapat dimulai apabila:
+
+- Aplikasi dapat diakses.
 - Lingkungan pengujian tersedia.
-- Persyaratan pengujian telah ditinjau.
-- Kredensial pengujian yang sah tersedia.
-- Fitur-fitur utama aplikasi sudah siap untuk diuji.
+- Skenario dan kasus pengujian telah disiapkan.
+- Kredensial pengujian tersedia.
+- Fitur yang menjadi cakupan pengujian dapat diakses.
 
-### 7. Exit Criteria
-Pengujian dapat dianggap selesai bila:
-- Semua kasus uji yang direncanakan telah dijalankan.
-- Hasil pengujian telah didokumentasikan.
-- Defect yang teridentifikasi telah dilaporkan.
-- Cacat kritis telah ditinjau.
-- Laporan ringkasan pengujian telah selesai.
+### 7. Kriteria Menyelesaikan Pengujian
 
-### 8. Risk Assessment
+Pengujian dapat dinyatakan selesai apabila:
 
-| Risk | Impact | Mitigation |
+- Seluruh Test Case yang direncanakan telah dijalankan.
+- Hasil aktual telah dicatat.
+- Status setiap Test Case telah ditentukan.
+- Bukti pengujian telah disimpan.
+- Ringkasan hasil pengujian telah dibuat.
+- Temuan bug telah didokumentasikan apabila ditemukan.
+
+### 8. Identifikasi Risiko
+
+| Risiko | Dampak | Penanganan |
 |---|---|---|
-| Application unavailable | High | Retry testing and document downtime |
-| Test account issue | Medium | Verify account availability |
-| Defect not detected | High | Improve test coverage |
-| Application changes during testing | Medium | Perform retesting |
-| Test evidence missing | Medium | Save screenshots during execution |
+| Aplikasi tidak dapat diakses | Pengujian tertunda | Coba akses kembali dan catat kendala |
+| Akun pengujian bermasalah | Pengujian Login terganggu | Periksa kredensial pengujian |
+| Hasil pengujian tidak terdokumentasi | Bukti pengujian tidak lengkap | Simpan screenshot saat pengujian |
+| Perubahan aplikasi selama pengujian | Hasil dapat berbeda | Lakukan pengujian ulang jika diperlukan |
+| Skenario pengujian tidak mencakup seluruh fungsi dalam cakupan | Potensi bug tidak terdeteksi | Tinjau kembali Test Scenario dan Test Case |
 
-### 9. Deliverables
-- Test Plan
-- Test Scenarios
-- Test Cases
-- Test Execution Report
-- Bug Reports
-- Test Summary Report
-- Test Evidence
-- Requirement Traceability Matrix
+### 9. Hasil yang Dihasilkan
 
-### 10. Conclusion
-Rencana pengujian ini menetapkan lingkup, pendekatan, lingkungan, risiko, serta kriteria pengujian untuk aplikasi web e-commerce.
-Proses pengujian akan berfokus pada validasi fungsionalitas utama pengguna dan identifikasi cacat melalui pengujian Manual Blackbox Testing.
+Dokumen yang dihasilkan dari proyek pengujian ini:
 
-Project Status: In Progress
+- Test Plan.
+- Test Scenarios.
+- Test Cases.
+- Requirement Traceability Matrix.
+- Test Execution Report.
+- Bug Reports.
+- Test Summary Report.
+- Test Evidence.
+
+### 10. Kesimpulan
+
+Rencana pengujian ini menjadi pedoman pelaksanaan pengujian aplikasi SauceDemo dengan cakupan modul Login, Inventory, dan Sorting.
+
+Pengujian dilakukan secara manual menggunakan metode Black Box Testing untuk memverifikasi fungsi aplikasi berdasarkan hasil yang diharapkan.
+
+**Project Status: Completed**
