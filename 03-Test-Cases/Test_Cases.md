@@ -1,16 +1,18 @@
-# Test Cases – E-Commerce Web Application
+## Informasi Proyek
 
-## Project Information
-- Application: SauceDemo (Swag Labs)
+- Aplikasi: SauceDemo (Swag Labs)
 - Website: https://www.saucedemo.com/
-- Testing Type: Manual Testing
-- Testing Method: Black Box Testing
-- Test Level: System Testing
-- Test Environment: Web Browser
-- Test Status: NOT RUN
+- Jenis Pengujian: Manual Testing
+- Metode Pengujian: Black Box Testing
+- Tingkat Pengujian: System Testing
+- Lingkungan Pengujian: Web Browser
+- Sistem Operasi: Windows
+- Browser: Microsoft Edge
+- Status Pengujian: COMPLETED
 
-## Objective
-Untuk memverifikasi bahwa fitur-fitur utama aplikasi e-commerce berfungsi sebagaimana mestinya, termasuk login, Inventory, dan penyortiran produk.
+## Tujuan
+
+Memverifikasi bahwa fitur Login, Inventory, dan Sorting pada aplikasi SauceDemo berjalan sesuai dengan hasil yang diharapkan.
 
 ---
 
