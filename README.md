@@ -4,7 +4,7 @@
 
 Proyek ini merupakan portofolio pengujian perangkat lunak pada aplikasi e-commerce SauceDemo (Swag Labs).
 
-Pengujian dilakukan secara manual menggunakan metode Black Box Testing untuk memastikan fitur utama aplikasi berjalan sesuai dengan hasil yang diharapkan.
+Pengujian dilakukan secara manual menggunakan metode Black Box Testing untuk memverifikasi fungsi aplikasi berdasarkan hasil yang diharapkan.
 
 ## 2. Informasi Proyek
 
@@ -15,16 +15,15 @@ Pengujian dilakukan secara manual menggunakan metode Black Box Testing untuk mem
 | Jenis Pengujian | Manual Testing |
 | Metode Pengujian | Black Box Testing |
 | Tingkat Pengujian | System Testing |
-| Lingkungan Pengujian | Web Browser |
+| Sistem Operasi | Windows |
+| Browser | Microsoft Edge |
 | Status Pengujian | Selesai |
 
 ## 3. Tujuan Pengujian
 
-Memastikan fitur Login, Inventory, dan Sorting berjalan sesuai dengan kebutuhan dan hasil yang diharapkan.
+Memastikan fitur Login, Inventory, dan Sorting berjalan sesuai dengan hasil yang diharapkan.
 
 ## 4. Cakupan Pengujian
-
-Pengujian mencakup tiga modul utama:
 
 ### Login
 - Login menggunakan kredensial valid.
@@ -52,6 +51,7 @@ Pengujian mencakup tiga modul utama:
 | Keterangan | Jumlah |
 |---|---:|
 | Total Test Case | 15 |
+| Dijalankan | 15 |
 | PASS | 15 |
 | FAIL | 0 |
 | BLOCKED | 0 |
@@ -61,13 +61,13 @@ Pengujian mencakup tiga modul utama:
 ## 6. Tools yang Digunakan
 
 - SauceDemo sebagai aplikasi yang diuji.
-- Web Browser untuk menjalankan pengujian.
+- Microsoft Edge sebagai browser pengujian.
 - GitHub untuk menyimpan dan menampilkan dokumentasi portofolio.
 
 ## 7. Struktur Proyek
 
 ```text
-SauceDemo-Manual-Testing/
+QA-Ecommerce-Manual-Testing-Portfolio/
 ├── README.md
 ├── 01-Test-Plan/
 │   └── Test_Plan.md
@@ -75,16 +75,23 @@ SauceDemo-Manual-Testing/
 │   └── Test_Scenarios.md
 ├── 03-Test-Cases/
 │   └── Test_Cases.md
-├── 04-Test-Evidence/
-│   ├── Login/
-│   ├── Inventory/
-│   └── Sorting/
-└── 05-Bug-Reports/
-    └── Bug_Reports.md
+├── 04-Bug-Reports/
+│   └── Bug_Reports.md
+├── 05-Test-Execution/
+│   └── Test_Execution.md
+├── 06-Test-Summary/
+│   └── Test_Summary.md
+└── 07-Evidence/
+    ├── README.md
+    ├── Login/
+    ├── Inventory/
+    └── Sorting/
 ```
 
 ## 8. Kesimpulan
 
-Berdasarkan hasil pengujian, seluruh 15 Test Case berhasil dijalankan dengan status PASS.
+Pengujian aplikasi SauceDemo mencakup tiga modul utama, yaitu Login, Inventory, dan Sorting, dengan total 15 Test Case.
 
-Pengujian ini menjadi bagian dari portofolio pembelajaran dan penerapan keterampilan Manual QA Engineer, khususnya dalam penyusunan skenario pengujian, pembuatan Test Case, pelaksanaan pengujian, dan dokumentasi hasil pengujian.
+Berdasarkan hasil pelaksanaan pengujian yang didokumentasikan, seluruh 15 Test Case memperoleh status PASS.
+
+Proyek ini merupakan bagian dari portofolio pembelajaran dan penerapan keterampilan Manual QA Engineer, meliputi penyusunan Test Plan, Test Scenario, Test Case, pelaksanaan pengujian, dokumentasi bukti pengujian, dan pelaporan hasil.
