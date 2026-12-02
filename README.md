@@ -1,51 +1,90 @@
-# E-Commerce Web Application – Manual QA Testing Portfolio
+# SauceDemo – Manual Testing Portfolio
 
-## Project Overview
-Proyek ini merupakan portofolio pengujian QA manual yang berfokus pada pengujian aplikasi web e-commerce dengan menggunakan teknik pengujian BlackBox Testing.
-Tujuannya adalah untuk memvalidasi fungsionalitas aplikasi, mengidentifikasi defect, serta mengevaluasi pengalaman pengguna berdasarkan persyaratan yang telah ditetapkan.
+## 1. Deskripsi Proyek
 
-## Application Under Test
-- Application: SauceDemo
-- Website: https://www.saucedemo.com/
-- Application Type: Web Application
+Proyek ini merupakan portofolio pengujian perangkat lunak pada aplikasi e-commerce SauceDemo (Swag Labs).
 
-## Role
-Junior QA Engineer | Manual Tester
+Pengujian dilakukan secara manual menggunakan metode Black Box Testing untuk memastikan fitur utama aplikasi berjalan sesuai dengan hasil yang diharapkan.
 
-## Testing Methodology
-- Black Box Testing
-- Functional Testing
-- Positive Testing
-- Negative Testing
-- Equivalence Partitioning
-- Boundary Value Analysis
-- Regression Testing
+## 2. Informasi Proyek
 
-## Testing Scope
-- Login
-- Product Inventory
-- Product Sorting
-- Product Details
-- Shopping Cart
-- Checkout
-- Order Completion
+| Keterangan | Detail |
+|---|---|
+| Nama Aplikasi | SauceDemo (Swag Labs) |
+| Website | https://www.saucedemo.com/ |
+| Jenis Pengujian | Manual Testing |
+| Metode Pengujian | Black Box Testing |
+| Tingkat Pengujian | System Testing |
+| Lingkungan Pengujian | Web Browser |
+| Status Pengujian | Selesai |
 
-## Tools
-- Google Chrome
-- Microsoft Excel / Google Sheets
-- GitHub
+## 3. Tujuan Pengujian
 
-## Project Deliverables
-- Test Plan
-- Test Scenarios
-- Test Cases
-- Bug Reports
-- Test Execution Report
-- Test Summary Report
-- Evidence / Screenshots
+Memastikan fitur Login, Inventory, dan Sorting berjalan sesuai dengan kebutuhan dan hasil yang diharapkan.
 
-## Project Status
-In Progress
+## 4. Cakupan Pengujian
 
-## Author
-Erlangga Setiyawan
+Pengujian mencakup tiga modul utama:
+
+### Login
+- Login menggunakan kredensial valid.
+- Login menggunakan password salah.
+- Login menggunakan username tidak valid.
+- Login dengan username kosong.
+- Login dengan password kosong.
+- Login menggunakan akun terkunci.
+
+### Inventory
+- Memastikan halaman Inventory tampil setelah login.
+- Memastikan seluruh produk ditampilkan.
+- Memverifikasi nama dan harga produk.
+- Memverifikasi gambar produk.
+- Memverifikasi halaman detail produk.
+
+### Sorting
+- Mengurutkan produk berdasarkan nama A sampai Z.
+- Mengurutkan produk berdasarkan nama Z sampai A.
+- Mengurutkan produk berdasarkan harga rendah ke tinggi.
+- Mengurutkan produk berdasarkan harga tinggi ke rendah.
+
+## 5. Ringkasan Hasil Pengujian
+
+| Keterangan | Jumlah |
+|---|---:|
+| Total Test Case | 15 |
+| PASS | 15 |
+| FAIL | 0 |
+| BLOCKED | 0 |
+| NOT RUN | 0 |
+| Tingkat Keberhasilan | 100% |
+
+## 6. Tools yang Digunakan
+
+- SauceDemo sebagai aplikasi yang diuji.
+- Web Browser untuk menjalankan pengujian.
+- GitHub untuk menyimpan dan menampilkan dokumentasi portofolio.
+
+## 7. Struktur Proyek
+
+```text
+SauceDemo-Manual-Testing/
+├── README.md
+├── 01-Test-Plan/
+│   └── Test_Plan.md
+├── 02-Test-Scenarios/
+│   └── Test_Scenarios.md
+├── 03-Test-Cases/
+│   └── Test_Cases.md
+├── 04-Test-Evidence/
+│   ├── Login/
+│   ├── Inventory/
+│   └── Sorting/
+└── 05-Bug-Reports/
+    └── Bug_Reports.md
+```
+
+## 8. Kesimpulan
+
+Berdasarkan hasil pengujian, seluruh 15 Test Case berhasil dijalankan dengan status PASS.
+
+Pengujian ini menjadi bagian dari portofolio pembelajaran dan penerapan keterampilan Manual QA Engineer, khususnya dalam penyusunan skenario pengujian, pembuatan Test Case, pelaksanaan pengujian, dan dokumentasi hasil pengujian.
