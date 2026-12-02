@@ -68,12 +68,12 @@ PASS
 
 ### Test Data
 - Username: standard_user
-- Password: Bebebe23.
+- Password: Bebebe23
 
 ### Test Steps
 1. Buka halaman login.
 2. Masukkan username yang valid.
-3. Masukkan password yang tidak valid (Bebebe23.).
+3. Masukkan password yang salah.
 4. Klik tombol login.
 
 ### Expected Result
@@ -336,10 +336,10 @@ PASS
 - Setiap harga yang dikaitkan di produk sudah sesuai.
 
 ### Actual Result
-Not executed.
+Seluruh nama dan harga produk berhasil ditampilkan dengan benar. Informasi nama dan harga setiap produk sesuai dengan data yang diharapkan.
 
 ### Status
-NOT RUN
+PASS
 
 ---
 
@@ -410,10 +410,10 @@ PASS
 - Gambar dan deskripsi produk ditampilkan dengan benar.
 
 ### Actual Result
-Not executed.
+Halaman detail Sauce Labs Backpack berhasil ditampilkan setelah produk dipilih. Nama produk, harga, gambar, dan deskripsi berhasil ditampilkan dengan benar dan sesuai dengan produk yang dipilih.
 
 ### Status
-NOT RUN
+PASS
 
 ---
 
@@ -434,7 +434,7 @@ NOT RUN
 - Halaman inventory berhasil ditampilkan.
 
 ### Test Data
-- Sort option: Name (A to Z)
+- Sort option: Nama (A to Z)
 
 ### Test Steps
 1. Login aplikasi.
@@ -470,7 +470,7 @@ PASS
 - Halaman Inventory sudah ditampilkan.
 
 ### Test Data
-- Sort option: Name (Z to A)
+- Sort option: Nama (Z to A)
 
 ### Test Steps
 1. Login aplikasi.
@@ -491,7 +491,7 @@ PASS
 
 ---
 
-## TC-SORT-003 – Sort Products by Price Low to High
+## TC-SORT-003 – Sortir produk dari harga rendah ke tinggi.
 
 | Field | Description |
 |---|---|
@@ -502,32 +502,32 @@ PASS
 | Priority | High |
 
 ### Preconditions
-- User is logged in.
-- Inventory page is displayed.
+- User berhasil login.
+- Halaman Inventory sudah ditampilkan.
 
 ### Test Data
-- Sort option: Price (low to high)
+- Sort option: harga (rendah ke tinggi)
 
 ### Test Steps
-1. Login to the application.
-2. Open the inventory page.
-3. Click the sorting dropdown.
-4. Select Price (low to high).
-5. Observe the product prices.
+1. Login aplikasi.
+2. Buka halaman inventory.
+3. Klik menu pilihan pengurutan.
+4. pilih harga rendah ke tinggi.
+5. Perhatikan produk yang ditampilkan.
 
 ### Expected Result
-- Products are sorted from the lowest price to the highest price.
-- The product order matches the ascending price order.
+- Produk diurutkan dari harga terendah hingga harga tertinggi.
+- Urutan produk sesuai dengan urutan harga dari yang terendah.
 
 ### Actual Result
-Not executed.
+Produk berhasil ditampilkan urutan dari harga rendah ke harga tinggi dan produk yang ditampilkan sudah benar.
 
 ### Status
-NOT RUN
+PASS
 
 ---
 
-## TC-SORT-004 – Sort Products by Price High to Low
+## TC-SORT-004 – Sortir produk dari harga tinggi ke rendah
 
 | Field | Description |
 |---|---|
@@ -538,28 +538,29 @@ NOT RUN
 | Priority | High |
 
 ### Preconditions
-- User is logged in.
-- Inventory page is displayed.
+- User berhasil login.
+- Halaman Inventory berhasil ditampilkan.
 
 ### Test Data
-- Sort option: Price (high to low)
+- Sort option: harga tinggi ke rendah
 
 ### Test Steps
-1. Login to the application.
-2. Open the inventory page.
-3. Click the sorting dropdown.
-4. Select Price (high to low).
-5. Observe the product prices.
+1. Login aplikasi.
+2. Buka halaman inventory.
+3. Klik menu pilihan pengurutan.
+4. Pilih opsi price (high to low).
+5. Perhatikan produk yang ditampikan.
 
 ### Expected Result
-- Products are sorted from the highest price to the lowest price.
-- The product order matches the descending price order.
+- Produk diurutkan dari harga tertinggi ke terendah.
+- Produk dengan harga paling mahal ditampilkan terlebih dahulu.
+- Produk dengan harga paling murah ditampilkan terakhir.
 
 ### Actual Result
-Not executed.
+Produk berhasil diurutkan berdasarkan harga dari tertinggi ke terendah. Produk dengan harga paling mahal ditampilkan terlebih dahulu dan produk dengan harga paling murah ditampilkan terakhir.
 
 ### Status
-NOT RUN
+PASS
 
 ---
 
@@ -568,38 +569,12 @@ NOT RUN
 
 | Metric | Result |
 |---|---|
-| Total Test Cases | 30 |
-| Executed | 0 |
-| Passed | 0 |
+| Total Test Cases | 15 |
+| Executed | 15 |
+| Passed | 15 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Run | 30 |
-| Pass Rate | N/A |
+| Not Run | 0 |
+| Pass Rate | 100% |
 
-## Test Execution Notes
-- Test cases have been designed but not executed.
-- Actual results will be updated during manual testing.
-- PASS or FAIL status will be assigned based on the observed application behavior.
-- Screenshots will be collected as test evidence.
-- Failed test cases will be documented in the Bug Reports folder.
 
----
-
-# 5. Test Case Status Legend
-
-| Status | Description |
-|---|---|
-| PASS | Actual result matches expected result |
-| FAIL | Actual result does not match expected result |
-| BLOCKED | Test execution cannot continue due to an issue |
-| NOT RUN | Test case has not been executed |
-
----
-
-# 6. Test Conclusion
-
-A total of 30 test cases have been prepared to validate the main functionality of the SauceDemo e-commerce application.
-
-The test cases cover login, inventory, sorting, shopping cart, checkout, and order completion.
-
-Test execution is pending. The final testing conclusion will be determined after all test cases have been executed and the results have been documented.
